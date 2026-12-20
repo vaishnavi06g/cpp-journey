@@ -12,10 +12,8 @@ void bubblesort(vector<int>& v){         //bubbleSort is the function name,vecto
             if( v[j] > v[j+1])
 
                 swap(v[j],v[j+1]);
-
         }
     }
-
 }
 
 int main(){
@@ -23,7 +21,7 @@ int main(){
     vector<int> v = {5,1,4,2,8};
 
     //sorting the vector v 
-
+    
     bubblesort(v);
 
     for(auto i: v)
